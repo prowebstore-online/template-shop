@@ -1,0 +1,20 @@
+{
+  "_comment": "VCQA config for church template",
+  "checks": {
+    "structure": {},
+    "lint": {},
+    "types": {},
+    "standards": {},
+    "testing": {},
+    "secrets": {},
+    "security": {},
+    "dependencies": {},
+    "confusion": { "enabled": false },
+    "react": { "enabled": false },
+    "container-health": { "enabled": false },
+    "styling": { "enabled": false },
+    "html-quality": { "enabled": false }
+  },
+  "ignore": [".vibe-check/**"],
+  "failUnder": 70
+}

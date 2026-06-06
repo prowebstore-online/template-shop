@@ -1,0 +1,11 @@
+{
+  "name": "@pws/template-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "echo 'scaffold TypeScript — run in scaffold/ dir'"
+  },
+  "license": "MIT"
+}

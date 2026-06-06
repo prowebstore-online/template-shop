@@ -1,0 +1,24 @@
+name = "pws-site-__SITE_ID__"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pws-data-__SITE_ID__"
+database_id = "__D1_DATABASE_ID__"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "pws-media"
+
+[observability]
+enabled = true
+
+# Secrets (set via wrangler secret put):
+#   STRIPE_SECRET_KEY — Stripe API key
+#   STRIPE_WEBHOOK_SECRET — Stripe webhook signing secret
+#   ANTHROPIC_API_KEY — for AI agent
+#   ADMIN_API_TOKEN — for admin auth
